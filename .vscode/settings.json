@@ -1,0 +1,8 @@
+{
+  // Template: substitute the actual path to this repository on each machine.
+  // On Windows use forward slashes or escaped backslashes.
+  // Example: "D:/code/copilot-skills" or "C:/Users/yourname/repos/copilot-skills"
+  "chat.agentSkillsLocations": [
+    "d:/software/ai-xkill"
+  ]
+}
